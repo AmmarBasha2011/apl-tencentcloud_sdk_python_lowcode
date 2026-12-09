@@ -1,20 +1,20 @@
 {
-  "name": "tencentcloud_sdk_python_lowcode",
-  "package": "tencentcloud-sdk-python-lowcode",
-  "version": "1.0.0",
-  "title": "مكتبة tencentcloud_sdk_python_lowcode — مكتبة tencentcloud للغة APL للغة APL",
-  "description": "مكتبة tencentcloud للغة APL. كلمات عربية للغة APL تلف حزمة tencentcloud.",
-  "entry": "tencentcloud_sdk_python_lowcode_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tencentcloud-sdk-python-lowcode"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tencentcloud_sdk_python_lowcode"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tencentcloud_sdk_python_lowcode"
+ "name": "tencentcloud_sdk_python_lowcode",
+ "package": "tencentcloud-sdk-python-lowcode",
+ "version": "1.0.0",
+ "title": "مكتبة tencentcloud_sdk_python_lowcode للغة APL",
+ "description": "مكتبة tencentcloud للغة APL. كلمات عربية للغة APL تلف حزمة tencentcloud.",
+ "entry": "tencentcloud_sdk_python_lowcode_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tencentcloud-sdk-python-lowcode"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tencentcloud_sdk_python_lowcode"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tencentcloud_sdk_python_lowcode"
 }
